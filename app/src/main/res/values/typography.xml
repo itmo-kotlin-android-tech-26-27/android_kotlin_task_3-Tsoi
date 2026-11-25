@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="type_weight_normal">400</integer>
+    <integer name="type_weight_medium">500</integer>
+    <integer name="type_weight_bold">700</integer>
+
+    <dimen name="type_display_large_size">64sp</dimen>
+    <dimen name="type_display_large_line_height">72sp</dimen>
+    <dimen name="type_display_medium_size">48sp</dimen>
+    <dimen name="type_display_medium_line_height">56sp</dimen>
+    <dimen name="type_headline_large_size">32sp</dimen>
+    <dimen name="type_headline_large_line_height">40sp</dimen>
+    <dimen name="type_headline_medium_size">28sp</dimen>
+    <dimen name="type_headline_medium_line_height">36sp</dimen>
+    <dimen name="type_title_large_size">24sp</dimen>
+    <dimen name="type_title_large_line_height">32sp</dimen>
+    <dimen name="type_title_medium_size">16sp</dimen>
+    <dimen name="type_title_medium_line_height">24sp</dimen>
+    <dimen name="type_body_large_size">16sp</dimen>
+    <dimen name="type_body_large_line_height">24sp</dimen>
+    <dimen name="type_body_medium_size">14sp</dimen>
+    <dimen name="type_body_medium_line_height">20sp</dimen>
+    <dimen name="type_body_small_size">12sp</dimen>
+    <dimen name="type_body_small_line_height">16sp</dimen>
+    <dimen name="type_label_large_size">16sp</dimen>
+    <dimen name="type_label_large_line_height">24sp</dimen>
+    <dimen name="type_label_small_size">11sp</dimen>
+    <dimen name="type_label_small_line_height">16sp</dimen>
+</resources>
